@@ -23,7 +23,7 @@
 ## Em 30 segundos
 
 ```bash
-git clone https://github.com/raphntc/apivigia.git
+git clone https://github.com/z3r4kdev/apivigia.git
 cd apivigia
 python3 -m apivigia https://api.exemplo.com/health
 ```
@@ -84,7 +84,7 @@ sem acesso à rede. É isso que permite testar tudo offline, em milissegundos.
 Requer **Python 3.10+**. Nenhuma dependência para instalar.
 
 ```bash
-git clone https://github.com/raphntc/apivigia.git
+git clone https://github.com/z3r4kdev/apivigia.git
 cd apivigia
 python3 -m apivigia https://api.exemplo.com/health
 ```
@@ -193,7 +193,7 @@ post de segunda continuam a partir daí:
 ### Usar como GitHub Action
 
 ```yaml
-- uses: raphntc/apivigia@main
+- uses: z3r4kdev/apivigia@main
   with:
     url: https://api.exemplo.com/health
     fail-on: high
